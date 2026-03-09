@@ -1,0 +1,72 @@
+{
+  "Usuarios": [
+    {
+      "id": "b6bb",
+      "nombre": "AdrianMora",
+      "email": "adrianoajdiod@gmail.com",
+      "contraseña": "123456",
+      "rol": "admin"
+    },
+    {
+      "id": "8d86",
+      "nombre": "Luna",
+      "email": "lunapapaya@gmail.com",
+      "contraseña": "12345",
+      "rol": "cliente"
+    },
+    {
+      "id": "2596",
+      "nombre": "Ale",
+      "email": "alejandronicmen@gmail.com",
+      "contraseña": "123",
+      "rol": "cliente"
+    },
+    {
+      "id": "197c",
+      "nombre": "Ale",
+      "email": "alejandronicmen@gmail.com",
+      "contraseña": "1234",
+      "rol": "admin"
+    }
+  ],
+  "Productos": [
+    {
+      "id": "d9aa",
+      "nombreProduct": "Control de PS5",
+      "tipoProduct": "Controles",
+      "descripProduct": "Ps5",
+      "imagen": "https://www.vrcellcr.com/cdn/shop/files/IMG-0214.jpg?v=1731775085&width=1946",
+      "comprado": true
+    },
+    {
+      "id": "69f0",
+      "nombreProduct": "Nintedo Swicht",
+      "tipoProduct": "Consola",
+      "descripProduct": "xkjnxas",
+      "imagen": "https://i5.walmartimages.com/seo/Handheld-Video-Game-Console-Retro-4-3inch-HD-Screen-Classic-Portable-Game-Nostalgic-Console-Children-Adults_19e10983-3fb8-4403-aa51-f5ce30de300f.51f5a3d926acce56f9eb997a1758c221.jpeg",
+      "comprado": true
+    },
+    {
+      "id": "17a8",
+      "nombreProduct": "Perifericos",
+      "tipoProduct": "Periféricos",
+      "descripProduct": "kit de perifericos",
+      "imagen": "https://ergo2play.com/cdn/shop/articles/M314_1080x.jpg?v=1633105598",
+      "comprado": true
+    },
+    {
+      "id": "9248",
+      "nombreProduct": "Control de Xbox",
+      "tipoProduct": "Controles",
+      "descripProduct": "xbox",
+      "imagen": "https://extremetechcr.com/wp-content/uploads/2025/02/40806.jpg"
+    },
+    {
+      "id": "9d92",
+      "nombreProduct": "Ps5",
+      "tipoProduct": "Consola",
+      "descripProduct": "ps5",
+      "imagen": "https://www.tiendavargas.com/images/thumbs/0008772_consola-play-station-5-slim-disco_510.jpeg"
+    }
+  ]
+}

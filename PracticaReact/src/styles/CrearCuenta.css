@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Outfit', sans-serif;
+    color: #18181b;
+}
+
+/* El div exterior que contiene todo el componente */
+body>div,
+#root {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenedor principal de la vista (el div más externo del componente) */
+h2 {
+    color: #18181b;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 500;
+    margin-bottom: 30px;
+    letter-spacing: -0.5px;
+    width: 100%;
+}
+
+/* El div que contiene los inputs (justo después del h2) */
+h2+div {
+    background: #ffffff;
+    padding: 44px 40px;
+    border-radius: 24px;
+    border: 1px solid #f0ede6;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.04);
+    width: 100%;
+    max-width: 380px;
+    display: flex;
+    flex-direction: column;
+    animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    margin: 0 auto;
+}
+
+/* Etiquetas */
+h4 {
+    margin: 16px 0 8px;
+    color: #71717a;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+}
+
+/* Campos de entrada y selecciones */
+input,
+select {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #e4e4e7;
+    border-radius: 12px;
+    font-size: 15px;
+    color: #18181b;
+    outline: none;
+    transition: all 0.2s ease;
+    background-color: #faf8f5;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+}
+
+input:focus,
+select:focus {
+    border-color: #18181b;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(24, 24, 27, 0.05);
+}
+
+input::placeholder {
+    color: #a1a1aa;
+}
+
+/* Selecciones */
+select option {
+    background-color: #ffffff;
+    color: #18181b;
+}
+
+/* Botón principal */
+button {
+    margin-top: 32px;
+    padding: 16px;
+    background-color: #18181b;
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-family: 'Outfit', sans-serif;
+}
+
+button:hover {
+    background-color: #27272a;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Animación de entrada flotante suave */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

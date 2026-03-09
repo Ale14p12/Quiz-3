@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap');
+
+/* Estilos específicos para la barra de navegación */
+.navbar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+    padding: 24px 40px;
+    background-color: transparent;
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: auto;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+    z-index: 1000;
+}
+
+.navbar-logo {
+    font-size: 24px;
+    font-weight: 600;
+    color: #18181b;
+    letter-spacing: -0.5px;
+    cursor: pointer;
+}
+
+.navbar-links {
+    list-style: none;
+    display: flex;
+    gap: 32px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-links li a {
+    text-decoration: none;
+    color: #71717a;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.navbar-links li a:hover {
+    color: #18181b;
+}
+
+.navbar-actions button {
+    margin-top: 0;
+    padding: 10px 20px;
+    background-color: #f4f4f5;
+    color: #18181b;
+    border: 1px solid #e4e4e7;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.navbar-actions button:hover {
+    background-color: #18181b;
+    color: #ffffff;
+    border-color: #18181b;
+    transform: translateY(-1px);
+}
